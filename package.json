@@ -1,0 +1,17 @@
+{
+  "name": "todo",
+  "version": "0.0.1",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {},
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
